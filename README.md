@@ -21,7 +21,7 @@
 
 **Back-end Stack**
 
-[![My Skills](https://skillicons.dev/icons?i=java,spring,php,moodle,python,fastapi,nodejs,ts)](https://skillicons.dev)  
+[![My Skills](https://skillicons.dev/icons?i=java,spring,php,xampp,python,fastapi,nodejs,ts)](https://skillicons.dev)  
                                                                                                                                                                                        
 **Database, DevOps and Tools**    
 
